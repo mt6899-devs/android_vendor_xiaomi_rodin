@@ -48,6 +48,14 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/rodin/proprietary/odm/etc/thermal-video.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-video.conf \
     vendor/xiaomi/rodin/proprietary/odm/etc/thermal-videochat.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-videochat.conf \
     vendor/xiaomi/rodin/proprietary/odm/etc/thermal-yuanshen.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-yuanshen.conf \
+    vendor/xiaomi/rodin/proprietary/odm/firmware/Conf_MultipleTest.ini:$(TARGET_COPY_OUT_ODM)/firmware/Conf_MultipleTest.ini \
+    vendor/xiaomi/rodin/proprietary/odm/firmware/focaltech_ts_fw_rodin.bin:$(TARGET_COPY_OUT_ODM)/firmware/focaltech_ts_fw_rodin.bin \
+    vendor/xiaomi/rodin/proprietary/odm/firmware/goodix_cfg_group_rodin.bin:$(TARGET_COPY_OUT_ODM)/firmware/goodix_cfg_group_rodin.bin \
+    vendor/xiaomi/rodin/proprietary/odm/firmware/goodix_firmware_rodin.bin:$(TARGET_COPY_OUT_ODM)/firmware/goodix_firmware_rodin.bin \
+    vendor/xiaomi/rodin/proprietary/odm/firmware/goodix_test_limits_255.csv:$(TARGET_COPY_OUT_ODM)/firmware/goodix_test_limits_255.csv \
+    vendor/xiaomi/rodin/proprietary/odm/firmware/rodin_fts_thp_config.ini:$(TARGET_COPY_OUT_ODM)/firmware/rodin_fts_thp_config.ini \
+    vendor/xiaomi/rodin/proprietary/odm/firmware/rodin_gtp_thp_config.ini:$(TARGET_COPY_OUT_ODM)/firmware/rodin_gtp_thp_config.ini \
+    vendor/xiaomi/rodin/proprietary/odm/firmware/rodin_gtp_thp_config_vendor.ini:$(TARGET_COPY_OUT_ODM)/firmware/rodin_gtp_thp_config_vendor.ini \
     vendor/xiaomi/rodin/proprietary/system_ext/etc/init/init.vtservice.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.vtservice.rc \
     vendor/xiaomi/rodin/proprietary/vendor/etc/MNL_Config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/MNL_Config.xml \
     vendor/xiaomi/rodin/proprietary/vendor/etc/audio_param/AudioParamOptions_mgvi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/AudioParamOptions_mgvi.xml \
@@ -275,19 +283,112 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/rodin/proprietary/vendor/etc/wifi/wpa_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant_overlay.conf \
     vendor/xiaomi/rodin/proprietary/vendor/firmware/BT_FW.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/BT_FW.cfg \
     vendor/xiaomi/rodin/proprietary/vendor/firmware/aw8697_haptic.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw8697_haptic.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/aw8697_rtp_1.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw8697_rtp_1.bin \
     vendor/xiaomi/rodin/proprietary/vendor/firmware/aw882xx_acf.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw882xx_acf.bin \
     vendor/xiaomi/rodin/proprietary/vendor/firmware/connfem.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/connfem.cfg \
     vendor/xiaomi/rodin/proprietary/vendor/firmware/conninfra.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/conninfra.cfg \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/fd_fpn_480_360_coef.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/fd_fpn_480_360_coef.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/fd_fpn_480_360_config.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/fd_fpn_480_360_config.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/fd_ipn_120_90_coef.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/fd_ipn_120_90_coef.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/fd_ipn_120_90_config.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/fd_ipn_120_90_config.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/fd_ipn_240_180_coef.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/fd_ipn_240_180_coef.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/fd_ipn_240_180_config.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/fd_ipn_240_180_config.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/fd_ipn_480_360_coef.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/fd_ipn_480_360_coef.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/fd_ipn_480_360_config.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/fd_ipn_480_360_config.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/fd_ipn_640_480_coef.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/fd_ipn_640_480_coef.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/fd_ipn_640_480_config.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/fd_ipn_640_480_config.bin \
     vendor/xiaomi/rodin/proprietary/vendor/firmware/fm_cust.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/fm_cust.cfg \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/fs19xx.fsm:$(TARGET_COPY_OUT_VENDOR)/firmware/fs19xx.fsm \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9895_cfg_62F681A_360hz.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9895_cfg_62F681A_360hz.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9895_cfg_64E96C0_multirate.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9895_cfg_64E96C0_multirate.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9895_cfg_6878v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9895_cfg_6878v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9895_cfg_6886v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9895_cfg_6886v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9895_cfg_6897v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9895_cfg_6897v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9895_cfg_6985v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9895_cfg_6985v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9895_cfg_6989v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9895_cfg_6989v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9895_firmware_1FFF0010_360hz.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9895_firmware_1FFF0010_360hz.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9895_firmware_1FFF0014_multirate.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9895_firmware_1FFF0014_multirate.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9895_firmware_6878v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9895_firmware_6878v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9895_firmware_6886v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9895_firmware_6886v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9895_firmware_6897v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9895_firmware_6897v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9895_firmware_6985v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9895_firmware_6985v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9895_firmware_6989v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9895_firmware_6989v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_cfg_1080x2280.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_cfg_1080x2280.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_cfg_1080x2400.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_cfg_1080x2400.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_cfg_6781v01_1080x2280.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_cfg_6781v01_1080x2280.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_cfg_6781v01_1080x2300.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_cfg_6781v01_1080x2300.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_cfg_6833v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_cfg_6833v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_cfg_6853v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_cfg_6853v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_cfg_6855v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_cfg_6855v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_cfg_6873v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_cfg_6873v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_cfg_6877v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_cfg_6877v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_cfg_6877v02.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_cfg_6877v02.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_cfg_6878v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_cfg_6878v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_cfg_6879v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_cfg_6879v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_cfg_6893v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_cfg_6893v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_cfg_6893v02.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_cfg_6893v02.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_cfg_6893v03.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_cfg_6893v03.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_cfg_6893v04.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_cfg_6893v04.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_cfg_6893v05.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_cfg_6893v05.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_cfg_6895v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_cfg_6895v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_cfg_6983v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_cfg_6983v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_firmware_1080x2280.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_firmware_1080x2280.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_firmware_1080x2400.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_firmware_1080x2400.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_firmware_6781v01_1080x2280.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_firmware_6781v01_1080x2280.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_firmware_6781v01_1080x2300.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_firmware_6781v01_1080x2300.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_firmware_6833v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_firmware_6833v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_firmware_6853v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_firmware_6853v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_firmware_6855v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_firmware_6855v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_firmware_6873v00.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_firmware_6873v00.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_firmware_6877v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_firmware_6877v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_firmware_6877v02.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_firmware_6877v02.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_firmware_6878v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_firmware_6878v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_firmware_6879v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_firmware_6879v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_firmware_6893v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_firmware_6893v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_firmware_6893v02.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_firmware_6893v02.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_firmware_6893v03.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_firmware_6893v03.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_firmware_6893v04.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_firmware_6893v04.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_firmware_6893v05.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_firmware_6893v05.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_firmware_6895v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_firmware_6895v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9896s_firmware_6983v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9896s_firmware_6983v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9916_cfg_6985v21.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9916_cfg_6985v21.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9916_firmware_6985v21.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9916_firmware_6985v21.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9916k_cfg_6991v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9916k_cfg_6991v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9916k_firmware_6991v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9916k_firmware_6991v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9916r_cfg_6991v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9916r_cfg_6991v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/gt9916r_firmware_6991v01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9916r_firmware_6991v01.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/haptic_config.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/haptic_config.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/lib3a.ccu:$(TARGET_COPY_OUT_VENDOR)/firmware/lib3a.ccu \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/lib3a.ccu_dummy:$(TARGET_COPY_OUT_VENDOR)/firmware/lib3a.ccu_dummy \
     vendor/xiaomi/rodin/proprietary/vendor/firmware/mali_csffw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mali_csffw.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/mt6627_fm_v1_coeff.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6627_fm_v1_coeff.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/mt6627_fm_v1_patch.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6627_fm_v1_patch.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/mt6630_fm_v1_coeff.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6630_fm_v1_coeff.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/mt6630_fm_v1_patch.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6630_fm_v1_patch.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/mt6630_fm_v2_coeff.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6630_fm_v2_coeff.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/mt6630_fm_v2_coeff_tx.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6630_fm_v2_coeff_tx.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/mt6630_fm_v2_patch.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6630_fm_v2_patch.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/mt6630_fm_v2_patch_tx.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6630_fm_v2_patch_tx.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/mt6631_fm_v1_coeff.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6631_fm_v1_coeff.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/mt6631_fm_v1_patch.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6631_fm_v1_patch.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/mt6632_fm_v1_coeff.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6632_fm_v1_coeff.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/mt6632_fm_v1_patch.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6632_fm_v1_patch.bin \
     vendor/xiaomi/rodin/proprietary/vendor/firmware/mt6635_fm_v1_coeff.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6635_fm_v1_coeff.bin \
     vendor/xiaomi/rodin/proprietary/vendor/firmware/mt6635_fm_v1_patch.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6635_fm_v1_patch.bin \
     vendor/xiaomi/rodin/proprietary/vendor/firmware/remoteproc_scp:$(TARGET_COPY_OUT_VENDOR)/firmware/remoteproc_scp \
     vendor/xiaomi/rodin/proprietary/vendor/firmware/soc7_0_ram_bt_1_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc7_0_ram_bt_1_1_hdr.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/soc7_0_ram_bt_1a_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc7_0_ram_bt_1a_1_hdr.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/soc7_0_ram_bt_1b_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc7_0_ram_bt_1b_1_hdr.bin \
     vendor/xiaomi/rodin/proprietary/vendor/firmware/soc7_0_ram_mcu_1_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc7_0_ram_mcu_1_1_hdr.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/soc7_0_ram_mcu_1a_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc7_0_ram_mcu_1a_1_hdr.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/soc7_0_ram_mcu_1b_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc7_0_ram_mcu_1b_1_hdr.bin \
     vendor/xiaomi/rodin/proprietary/vendor/firmware/soc_fm_v1_coeff.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc_fm_v1_coeff.bin \
     vendor/xiaomi/rodin/proprietary/vendor/firmware/soc_fm_v1_patch.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc_fm_v1_patch.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/st_fts_L11.ftb:$(TARGET_COPY_OUT_VENDOR)/firmware/st_fts_L11.ftb \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/st_fts_L11a.ftb:$(TARGET_COPY_OUT_VENDOR)/firmware/st_fts_L11a.ftb \
     vendor/xiaomi/rodin/proprietary/vendor/firmware/txpowerctrl.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/txpowerctrl.cfg \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/v1_fac_fld_coef.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/v1_fac_fld_coef.bin \
+    vendor/xiaomi/rodin/proprietary/vendor/firmware/v1_fac_fld_config.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/v1_fac_fld_config.bin \
     vendor/xiaomi/rodin/proprietary/vendor/firmware/wifi.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi.cfg \
     vendor/xiaomi/rodin/proprietary/vendor/lib/egl/egl.cfg:$(TARGET_COPY_OUT_VENDOR)/lib/egl/egl.cfg \
     vendor/xiaomi/rodin/proprietary/vendor/libnfc-nxp_RF.conf:$(TARGET_COPY_OUT_VENDOR)/libnfc-nxp_RF.conf \
