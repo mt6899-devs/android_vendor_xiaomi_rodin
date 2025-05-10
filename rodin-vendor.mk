@@ -10,6 +10,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/rodin/proprietary/odm/etc/df_default.xml:$(TARGET_COPY_OUT_ODM)/etc/df_default.xml \
     vendor/xiaomi/rodin/proprietary/odm/etc/dsi_o10_36_02_0b_dsc_vdo_mi.xml:$(TARGET_COPY_OUT_ODM)/etc/dsi_o10_36_02_0b_dsc_vdo_mi.xml \
     vendor/xiaomi/rodin/proprietary/odm/etc/dsi_o10_42_02_0a_dsc_vdo_mi.xml:$(TARGET_COPY_OUT_ODM)/etc/dsi_o10_42_02_0a_dsc_vdo_mi.xml \
+    vendor/xiaomi/rodin/proprietary/odm/etc/init.panel_info.sh:$(TARGET_COPY_OUT_ODM)/etc/init.panel_info.sh \
     vendor/xiaomi/rodin/proprietary/odm/etc/init/display.rc:$(TARGET_COPY_OUT_ODM)/etc/init/display.rc \
     vendor/xiaomi/rodin/proprietary/odm/etc/init/vendor.xiaomi.hardware.aidl.mtdservice-miteeservice.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.xiaomi.hardware.aidl.mtdservice-miteeservice.rc \
     vendor/xiaomi/rodin/proprietary/odm/etc/init/vendor.xiaomi.hardware.mediaeventgatherservice.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.xiaomi.hardware.mediaeventgatherservice.rc \
@@ -768,6 +769,12 @@ PRODUCT_PACKAGES += \
     librhytheyecare \
     libsdr2hdr \
     libsre \
+    libtensorflowlite_touch_c \
+    libtouchreport \
+    libtouchreport_alg_fts \
+    libtouchreport_alg_goodix \
+    libtouchreport_hal \
+    libtouchreport_sensor \
     libtruetone \
     libvideomode \
     vendor.xiaomi.hardware.framecapturemanager-V1-ndk \
@@ -853,7 +860,8 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hw.touchfeature-service \
     vendor.xiaomi.sensor.citsensorservice.aidl \
     mlipayd_mitee \
-    mtd_mitee
+    mtd_mitee \
+    toucheventcheck
 
 PRODUCT_PACKAGES += \
     vendor_bin_hw_android_hardware_graphics_allocator-V2-service-mediatek \
