@@ -31061,6 +31061,34 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libmiocr",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/libmiocr.so",
+            ],
+            shared_libs: [
+                "libneuron_runtime.8",
+                "liblog",
+                "libGLESv2",
+                "libEGL",
+                "libz",
+                "libdl",
+                "libm",
+                "libc",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libmiphone_capture_bokeh",
     owner: "xiaomi",
     strip: {
@@ -32021,15 +32049,6 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
-    name: "arm.mali.platform-mediatek.xml",
-    owner: "xiaomi",
-    src: "proprietary/vendor/etc/vintf/manifest/arm.mali.platform-mediatek.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
     name: "audio.effect.aidl.xml",
     owner: "xiaomi",
     src: "proprietary/vendor/etc/vintf/manifest/audio.effect.aidl.xml",
@@ -32204,6 +32223,15 @@ prebuilt_etc_xml {
     name: "vendor.xiaomi.hardware.displayfeature_aidl-service.xml",
     owner: "xiaomi",
     src: "proprietary/vendor/etc/vintf/manifest/vendor.xiaomi.hardware.displayfeature_aidl-service.xml",
+    filename_from_src: true,
+    sub_dir: "vintf/manifest",
+    soc_specific: true,
+}
+
+prebuilt_etc_xml {
+    name: "vendor.xiaomi.hardware.dynamiccameraserver.xml",
+    owner: "xiaomi",
+    src: "proprietary/vendor/etc/vintf/manifest/vendor.xiaomi.hardware.dynamiccameraserver.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
     soc_specific: true,
@@ -32853,34 +32881,6 @@ cc_prebuilt_binary {
                 "libbinder_ndk",
                 "android.hardware.graphics.allocator-V2-ndk",
                 "android.hardware.graphics.allocator-V2-mediatek",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw/mt6899",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "arm.mali.platform-service.mediatek.mt6899",
-    owner: "xiaomi",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/mt6899/arm.mali.platform-service.mediatek.mt6899",
-            ],
-            shared_libs: [
-                "arm.mali.platform-V2-ndk",
-                "libbase",
-                "libbinder_ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -34237,13 +34237,6 @@ install_symlink {
     soc_specific: true,
     installed_location: "bin/hw/android.hardware.graphics.allocator-V2-service-mediatek",
     symlink_target: "/vendor/bin/hw/mt6899/android.hardware.graphics.allocator-V2-service-mediatek.mt6899",
-}
-
-install_symlink {
-    name: "vendor_bin_hw_arm_mali_platform-service_mediatek",
-    soc_specific: true,
-    installed_location: "bin/hw/arm.mali.platform-service.mediatek",
-    symlink_target: "/vendor/bin/hw/mt6899/arm.mali.platform-service.mediatek.mt6899",
 }
 
 install_symlink {
