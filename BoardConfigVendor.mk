@@ -13,6 +13,7 @@ AB_OTA_PARTITIONS += \
     gpueb \
     gz \
     lk \
+    logo \
     mcf_ota \
     mcupm \
     modem \
